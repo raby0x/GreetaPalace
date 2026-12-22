@@ -266,49 +266,6 @@ SESSION_SECRET=your_session_secret_here
 - **Search Functionality**: Quick data access
 
 
-## 🔧 Configuration
-
-### Database Configuration
-```javascript
-// conn.js
-const dbconn = mongoose.connect(process.env.MONGO_URL, {
-  useNewUrlParser: true,
-  useUnifiedTopology: true
-});
-```
-
-### Session Configuration
-```javascript
-// app.js
-app.use(expressSession({
-  resave: false,
-  cookie: { maxAge: 60000 },
-  saveUninitialized: false,
-  secret: process.env.SESSION_SECRET
-}));
-```
-
-### File Upload Configuration
-```javascript
-// services/multer.js
-const upload = multer({
-  dest: 'public/uploads/',
-  limits: { fileSize: 5 * 1024 * 1024 } // 5MB limit
-});
-```
-
-## 🤝 Contributing
-
-### Development Workflow
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Test thoroughly
-5. Submit a pull request
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 
 **Built with ❤️ for Greta Palace Hotel Management System** 
